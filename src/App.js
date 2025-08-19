@@ -7,7 +7,10 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+         This is demo project for docker project with React and docker compose.
+        </p>
+         <p>
+         This is demo project for docker project with React and docker compose.
         </p>
         <a
           className="App-link"
